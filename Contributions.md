@@ -14,7 +14,10 @@ If it's something that can interest you, contact via [Telegram](https://t.me/mea
 
 There is a guide on how to start back-end server inside back-end folder README.
 
-We use #Svelte for front-end, links: [tutorial](https://svelte.dev/tutorial), [documentation](https://svelte.dev/docs). SvelteKit for building: [documentation](https://kit.svelte.dev/docs)
+We use Svelte for front-end, links: [tutorial](https://svelte.dev/tutorial), [documentation](https://svelte.dev/docs). SvelteKit for building: [documentation](https://kit.svelte.dev/docs)
+
+Some other tools we use (links to documentation): [leaflet](https://leafletjs.com/), [tailwind](https://tailwindcss.com/docs), [noUiSlider](https://refreshless.com/nouislider/), [swiper](https://swiperjs.com/svelte), [svelte-i18n](https://github.com/kaisermann/svelte-i18n), [polybooljs](https://github.com/velipso/polybooljs)
+
 We suggest to name branches this way:
 
 - **fix/something-bad** - for bug fixes

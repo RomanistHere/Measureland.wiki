@@ -8,7 +8,7 @@ Back-end and Front-end are two processes running independently from each other a
 - rename `.env-example` file to `.env`
 - go through the variables in `.env` file, they contain ports you might want to set up
 - set up path to your DB, `.env-example` contains the default one
-- (optional) [import ready-made samples](https://github.com/RomanistHere/Measureland/tree/master/back-end/db%20samples)
+- (optional) [import ready-made samples](https://github.com/RomanistHere/Measureland/tree/master/back-end/db%20samples) so you DB won't be empty
 - run `app.js` (`node app.js` or `npm start`)
 - to make emailing work, acquire Mailgun account and use your sandbox credentials
 

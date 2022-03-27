@@ -25,4 +25,4 @@ SvelteKit is used for Front-end in Measureland.
 - `npm install` in the root folder
 - `npm start`
 
-If you didn't change anything, opening `http://localhost:8080/` should reveal Measureland running locally. If you change ports to your own, don't forget to change it for [front-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/src/lib/utilities/api.js#L2) and [back-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/back-end/.env-example#L10)
+If you didn't change anything, opening `http://localhost:8080/` should reveal Measureland running locally. If you want to change ports to your own, do it for both [front-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/src/lib/utilities/api.js#L2) and [back-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/back-end/.env-example#L10)

@@ -39,3 +39,43 @@ Here's the list of all tools we use that collect and process data. Please, creat
 - DeepL-node package we use: https://github.com/DeepLcom/deepl-node
 - Franc (text language detection): https://github.com/wooorm/franc
 
+## Infrastructure
+
+### DigitalOcean
+
+- Website: https://www.digitalocean.com/
+- Terms of Use: https://www.digitalocean.com/legal/terms-of-service-agreement
+- Privacy Policy: https://www.digitalocean.com/legal/privacy-policy
+
+### CloudFlare
+
+- Website: https://www.cloudflare.com/en-gb/
+- Terms of Use: https://www.cloudflare.com/en-gb/website-terms/
+- Privacy Policy: https://www.cloudflare.com/en-gb/privacypolicy/
+
+### Mailgun
+
+- Website: https://www.mailgun.com/
+- Terms of Use: https://www.mailgun.com/legal/terms/
+- Privacy Policy: https://www.mailgun.com/legal/privacy-policy/
+
+### ProtonMail
+
+- Website: https://protonmail.com/
+- Terms of Use: https://protonmail.com/terms-and-conditions
+- Privacy Policy: https://protonmail.com/privacy-policy
+- Transparency Report: https://protonmail.com/blog/transparency-report/
+
+## Logs and errors
+
+### Sentry (will be removed soon)
+
+- Website: https://sentry.io/welcome/
+- Terms of Use: https://sentry.io/terms/
+- Privacy Policy: https://sentry.io/privacy/
+
+### Plausible
+
+- Website: https://plausible.io/
+- Data Policy: https://plausible.io/data-policy
+- Privacy Policy: https://plausible.io/privacy

@@ -53,6 +53,12 @@ Here's the list of all tools we use that collect and process data. Please, creat
 - Terms of Use: https://www.cloudflare.com/en-gb/website-terms/
 - Privacy Policy: https://www.cloudflare.com/en-gb/privacypolicy/
 
+### GitHub (obviously)
+
+- Website: https://github.com/
+- Terms of Use: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+- Privacy Policy: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+
 ### Mailgun
 
 - Website: https://www.mailgun.com/

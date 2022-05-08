@@ -59,6 +59,12 @@ Here's the list of all tools we use that collect and process data. Please, creat
 - Terms of Use: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
 - Privacy Policy: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
 
+### MongoDB
+
+- Website: https://www.mongodb.com
+- Terms of Use: https://www.mongodb.com/legal/terms-of-use
+- Privacy Policy: https://www.mongodb.com/legal/privacy-policy
+
 ### Mailgun
 
 - Website: https://www.mailgun.com/

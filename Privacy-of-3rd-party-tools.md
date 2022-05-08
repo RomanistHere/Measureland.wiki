@@ -85,3 +85,5 @@ Here's the list of all tools we use that collect and process data. Please, creat
 - Website: https://plausible.io/
 - Data Policy: https://plausible.io/data-policy
 - Privacy Policy: https://plausible.io/privacy
+
+As you might have noticed, we don't use authorization with Google or Apple, not their analytics or APIs. That's because we care about privacy of our users even if they don't. And we're going to keep it that way. 

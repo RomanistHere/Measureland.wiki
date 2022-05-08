@@ -1,4 +1,4 @@
-Here's the list of all tools we use that collect and process data. Please, create an issue if something's missing or if some of these tools look suspicious and untrustworthy.
+Here's the list of all tools we use that can collect or process some parts of data. Please, create an issue if something's missing or if some of these tools look suspicious and untrustworthy.
 
 ## Map
 

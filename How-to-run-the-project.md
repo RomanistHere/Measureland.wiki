@@ -9,7 +9,8 @@ Back-end and Front-end are two processes running independently from each other a
 - go through the variables in `.env` file, they contain ports you might want to set up. Notice, that you might need to get your own keys for some APIs in order to make them work.
 - set up path to your DB, `.env-example` contains the default one
 - (optional) [import ready-made samples](https://github.com/RomanistHere/Measureland/tree/master/back-end/db%20samples) so you DB won't be empty
-- run `app.js` (`node app.js` or `npm start` - nodemon needs to be installed globally)
+- run `app.js` (`node app.js` or `npm start` - `nodemon` needs to be installed, though)
+- this will launch back-end server on :3000 port by default
 - to make emailing work, acquire Mailgun account and use your sandbox credentials
 
 If there are problems with indexes:
@@ -25,4 +26,4 @@ SvelteKit is used for Front-end in Measureland.
 - `npm install` in the root folder
 - `npm start`
 
-If you didn't change anything, opening `http://localhost:8080/` should reveal Measureland running locally. If you want to change ports to your own, do it for both [front-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/src/lib/utilities/api.js#L2) and [back-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/back-end/.env-example#L10)
+If you didn't change anything, opening `http://localhost:8080/` should reveal Measureland running locally. If you want to change ports to your own, you can do it for both [front-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/src/lib/utilities/api.js#L2) and [back-end](https://github.com/RomanistHere/Measureland/blob/chore/migrate-to-svelte/back-end/.env-example#L10)
